@@ -29,6 +29,7 @@ public class ProductService {
             return ResponseEntity.status(HttpStatus.BAD_REQUEST).body("Product ID not found");
         }
         Product pro=new Product();
+
         pro.setId(product.getId());
        pro.setCurrency(product.getCurrency());
        pro.setDescription(product.getDescription());
